@@ -136,12 +136,65 @@ A：カフェイン大量。服用後 2 h のため胃洗浄せず。制吐薬�
 
 | 方法 | 位置づけ |
 |---|---|
-| **活性炭（単回）** | 除染の **第一選択**。危ない量を飲んで原則 1 h 以内 |
+| **活性炭（単回）** | 除染の **第一選択**。危ない量を飲んで原則 1 h 以内（1 h 以降も条件つきで考える → 5-1） |
 | **活性炭（反復、MDAC）** | 腸肝循環する薬・徐放錠（6-3） |
 | **胃洗浄** | **例外的**。1 h 以内の **致死的な服毒** で、気道を守れるときだけ（7 章） |
 | **腸洗浄（WBI）** | 活性炭が効かない薬（鉄・Li）の大量、徐放錠、ボディパッカー（9 章） |
 | 催吐 | **しない**（吐根シロップ・指で吐かせるのは推奨されない） |
 | 下剤 | **ルーチンでは使わない**（クエン酸マグネシウム・ソルビトールの併用は効果がはっきりせず、脱水・電解質異常を起こす） |
+
+### 5-1. なぜ「1 時間」なのか（根拠）
+
+**結論**
+- **胃洗浄**：1 h を過ぎたら **基本的にしない**（国際的な見解）。そもそも **1 h 以内でもルーチンではしない**
+- **活性炭**：1 h は **目安で、締め切りではない**。position paper 自体が「1 h 以降の効果は否定できない」と書いている
+
+**「1 時間」の出どころ**
+AACT/EAPCCT（米国臨床中毒学会・欧州中毒センター協会）の position paper。日本中毒学会の胃洗浄の適応（1 h 以内）も同じ考え方。
+根拠の中心は **健康ボランティアの研究**（少量の薬を飲んでもらい、時間をずらして活性炭・胃洗浄をして、吸収がどれだけ減るかを見る）。
+
+| 活性炭を飲んだ時間（服薬後） | 吸収が減った割合（平均、活性炭 50 g 以上の研究） |
+|---|---|
+| 30 分 | 47% |
+| 60 分 | 40% |
+| 120 分 | 17% |
+| 180 分 | 21% |
+
+- 時間がたつほど効果が落ちる → 「1 h を過ぎると臨床的に意味のある差になるか疑わしい」とされた
+- 胃洗浄も、回収できる量は時間とともに減り、ばらつきが大きい。洗浄で胃の中身を十二指腸に押し流すこともある
+
+**実際の患者での研究（転帰を見たもの）**
+
+| 研究 | 比べたもの | 結果 |
+|---|---|---|
+| Kulig 1985 | 胃内容除去（胃洗浄・吐根）＋活性炭 vs 活性炭だけ | 全体では差なし。**意識障害があり 1 h 以内に胃洗浄した群だけ** 良かった（これも「1 h」の根拠として引用される） |
+| Merigian 1990 | 胃内容除去あり vs なし | 改善なし。**誤嚥性肺炎・ICU 入室が増えた** |
+| Pond 1995（876 人） | 胃内容除去＋活性炭 vs 活性炭だけ | **1 h 以内に来た人でも差なし** |
+| Merigian 2002（1,479 人） | 活性炭 vs なし | 差なし |
+| Cooper 2005（327 人） | 活性炭 vs なし（服用後 12 h 以内に来た人） | 差なし |
+| Eddleston 2008（約 4,600 人、スリランカ） | 活性炭（単回・反復）vs なし（農薬・キョウチクトウなど） | 死亡率に差なし |
+
+→ **1 h 以内でさえ、転帰が良くなるという証拠はない**。
+「1 h を過ぎたら効かない」と証明されたのではなく、「1 h 以内ですら効果がはっきりしないので、効果がさらに落ちる 1 h 以降は勧めない」という理屈。
+
+**限界（活性炭の 1 h が「目安」である理由）**
+- 臨床試験は **軽症・低リスクの人が大半**（何もしなくても助かる人）。重症になりうる人で効くかどうかは、試験の規模では見えない
+- ボランティア研究は **少量・空腹・健康な人**。実際の大量服薬では次のことが起きて、**何時間も吸収が続く** ことがある
+  - 胃の動きが落ちる（抗コリン薬・オピオイド・TCA）
+  - 錠剤が固まって塊になる
+  - 徐放錠がゆっくり溶ける
+- 1 h 以降の活性炭を支持するデータ（観察研究・薬物動態の研究で、RCT ではない）
+  - シタロプラム：活性炭で QT 延長のリスクが下がった（Isbister 2007、後ろ向き研究）
+  - セルトラリン：服用後 4 h までの活性炭で AUC（体に入った薬の量）が減った（Cooper 2015）
+- 害の大きさも違う：活性炭は **意識が清明なら** 重い合併症は少ない（吐くことは多い）。胃洗浄は誤嚥・穿孔などの害がはっきりしている
+
+**実際の使い分け**
+
+| | 1 h 以内 | 1 h 以降 |
+|---|---|---|
+| 胃洗浄 | 致死的な服毒＋気道を守れるときだけ考える | **しない**（例外：致死的な薬が CT で大量に残っていて気道を守れる。エビデンスはないので上級医・中毒110番と相談 → 8 章） |
+| 活性炭 | 危ない量なら考える | **徐放錠・胃の動きを落とす薬・大量服薬・MDAC の対象薬** なら考える |
+| 共通 | 低毒性・少量なら時間に関係なくしない。気道を守れないなら、挿管しない限りしない | |
 
 ---
 
@@ -350,5 +403,13 @@ CT で胃内に錠剤（塊）が見えた
 - Chyka PA, et al. Position paper: single-dose activated charcoal. *Clin Toxicol*. 2005;43:61-87.
 - AACT/EAPCCT. Position statement and practice guidelines on the use of multi-dose activated charcoal in the treatment of acute poisoning. *J Toxicol Clin Toxicol*. 1999;37:731-751.
 - Thanacoody R, et al. Position paper update: whole bowel irrigation for gastrointestinal decontamination of overdose patients. *Clin Toxicol*. 2015;53:5-12.
+- Kulig K, et al. Management of acutely poisoned patients without gastric emptying. *Ann Emerg Med*. 1985;14:562-567.
+- Merigian KS, et al. Prospective evaluation of gastric emptying in the self-poisoned patient. *Am J Emerg Med*. 1990;8:479-483.
+- Pond SM, et al. Gastric emptying in acute overdose: a prospective randomised controlled trial. *Med J Aust*. 1995;163:345-349.
+- Merigian KS, Blaho KE. Single-dose oral activated charcoal in the treatment of the self-poisoned patient: a prospective, randomized, controlled trial. *Am J Ther*. 2002;9:301-308.
+- Cooper GM, et al. A randomized controlled trial of activated charcoal for the routine management of oral drug overdose. *QJM*. 2005;98:655-660.
+- Eddleston M, et al. Multiple-dose activated charcoal in acute self-poisoning: a randomised controlled trial. *Lancet*. 2008;371:579-587.
+- Isbister GK, et al. Activated charcoal decreases the risk of QT prolongation after citalopram overdose. *Ann Emerg Med*. 2007;50:593-600.
+- Cooper JM, et al. The pharmacokinetics of sertraline in overdose and the effect of activated charcoal. *Br J Clin Pharmacol*. 2015;79:307-315.
 - 日本中毒学会 編『急性中毒標準診療ガイド』じほう, 2008.
 - 日本中毒情報センター（中毒110番）https://www.j-poison-ic.jp/
